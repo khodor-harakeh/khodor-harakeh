@@ -32,4 +32,5 @@ I build production-grade AI systems, low-level networked applications, and high-
 
 ### 📬 Connect With Me
 - **LinkedIn**: [linkedin.com/in/khodor-harakeh-7a117129b/](https://linkedin.com/in/khodor-harakeh-7a117129b/)
+- **Website**: [khodor-harakeh.netlify.app](https://khodor-harakeh.netlify.app/)
 - **Email**: `lb.harakeh.khodor@gmail.com`
